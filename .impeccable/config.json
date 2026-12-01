@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "TONG_QUAN_DU_AN.html"
+        ],
+        "createdAt": "2026-11-10T03:01:18.246Z",
+        "reason": "false positive: detector pairs a dark-theme token with a light-theme surface (it resolves --muted without the prefers-color-scheme block). Verified in Chrome: computed color of every flagged element matches its actual background token, all pairs >=4.5:1 in both themes."
+      }
+    ]
+  }
+}
